@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flappy Bird</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <section class="game-shell" aria-labelledby="game-title">
+        <div class="game-copy">
+          <p class="eyebrow">First Build</p>
+          <h1 id="game-title">Flappy Bird</h1>
+          <p class="description">
+            A smooth starter foundation with bird movement, gravity, and flap
+            controls. Pipes and scoring come next.
+          </p>
+        </div>
+
+        <div class="canvas-wrap">
+          <canvas
+            id="game"
+            width="420"
+            height="720"
+            aria-label="Flappy Bird game canvas"
+          ></canvas>
+          <div class="controls">
+            <span>Space / Up Arrow</span>
+            <span>Click / Tap to flap</span>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
